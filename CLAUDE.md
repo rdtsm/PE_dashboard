@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **ValuScope** is a single-file static dashboard (`index.html`) tracking P/E ratios across 5 global sectors: Banks, Fintechs, Telecom Integrated, Telecom Mobile, and Cybersecurity. No build step, no backend, no package manager.
 
-Live at: `https://rdtsm2.github.io/PE_dashboard/`
+Live at: `https://rdtsm.github.io/PE_dashboard/`
 
 ## Local Development
 

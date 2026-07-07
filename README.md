@@ -7,7 +7,7 @@
 ## Live URL
 
 ```
-https://rdtsm2.github.io/PE_dashboard/
+https://rdtsm.github.io/PE_dashboard/
 ```
 
 ---
